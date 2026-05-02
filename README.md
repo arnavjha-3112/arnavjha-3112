@@ -1,6 +1,6 @@
 # Hi, I'm Arnav 👋
 
-🎯 Aspiring Data Analyst skilled in SQL, Excel, and Power BI  
+🎯 Data Analyst skilled in SQL, Excel, and Power BI  
 
 ---
 
