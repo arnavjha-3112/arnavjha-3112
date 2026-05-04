@@ -35,10 +35,9 @@
 - Identified 67% backlog and ~16% SLA compliance indicating operational gaps  
 - Built dashboard to monitor ticket trends, SLA performance, and satisfaction  
 
-🔗  [View Project](https://github.com/arnavjha-3112/Customer-Support-Performance-SLA-Analysis-Excel-Sql-PowerBi)
----
-
 🔗 [View Project](https://github.com/arnavjha-3112/Customer-Support-Performance-SLA-Analysis-Excel-Sql-PowerBi)
+--- 
+
 ## 🎯 What I'm Looking For
 - Data Analyst / Business Analyst internships  
 - Roles involving SQL, Excel, and dashboarding  
